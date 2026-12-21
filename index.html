@@ -129,7 +129,7 @@ var P=[{id:"a",nm:"٢٥٠ مل",v:.25,c:30,p:6500,sp:"عبوة PET شفافة ب
 var PL=[{k:"بدون اشتراك",d:0,s:0},{k:"أسبوعي",d:7,s:.05},{k:"نصف شهري",d:15,s:.08},{k:"شهري",d:30,s:.12}];
 var cart={},plan=1,paused=false,skip={};
 function money(x){return n(Math.round(x))+" جنيه"}
-var PH={"a": "images/img-3.webp", "b": "images/img-4.webp", "c": "images/img-5.webp"},HF={a:"60%",b:"78%",c:"94%"},HT={a:118,b:138,c:158},AL={a:"٢٥٠ مل",b:"٦٠٠ مل",c:"١٫٥ لتر"};
+var PH={"a": "img-3.webp", "b": "img-4.webp", "c": "img-5.webp"},HF={a:"60%",b:"78%",c:"94%"},HT={a:118,b:138,c:158},AL={a:"٢٥٠ مل",b:"٦٠٠ مل",c:"١٫٥ لتر"};
 function art(k){if(k=="e"){var q='<img src="'+PH.a+'" height="112" alt="عبوة الخندق ٢٥٠ مل" style="margin-inline:-5px">';return q+q+q}return '<img src="'+PH[k]+'" height="'+HT[k]+'" alt="عبوة الخندق '+AL[k]+'">'}
 function pick(l,k){$("#cap span").textContent="عبوة "+l;var i=$("#ph");i.src=PH[k];i.alt="عبوة الخندق "+l;i.style.height=HF[k]}
 function sizes(){$("#cards").innerHTML=P.map(function(i){return '<div class="card"><div class="bt">'+art(i.id)+'</div><h3>'+i.nm+'</h3><small>'+n(i.c)+' عبوة، '+i.sp+'</small><small>كالسيوم ٤٢ · مغنيسيوم ١٨ · TDS ٢٧٠</small><div class="price">'+money(i.p)+'</div><small>'+money(i.p/(i.v*i.c))+' لكل لتر</small><button class="btn" data-add="'+i.id+'">أضف للسلة</button></div>'}).join("")}
